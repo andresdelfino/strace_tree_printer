@@ -46,11 +46,13 @@ ROOT_PATH is the path where the logs are located. Defaults to the working direct
 
 # Output
 
-The environment variables of processes are dumped in .envp files.
+The environment variables of processes are dumped in `PREFIX.PID.envp` files, written to ROOT_PATH.
 
 The Output column tells if the command wrote to `stdout` or `stderr`.
 
 A question mark exit status means the thread was terminated by another thread of the same thread group (see `exit_group(2)`).
+
+A signal name exit status means the process was killed by that signal.
 
 An exclamation mark suffix on pathname and argv means the values mirror the values of the process's parent, as no `execve(2)` call was found.
 

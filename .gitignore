@@ -1,2 +1,4 @@
 output.*
 *.envp
+__pycache__/
+*.py[cod]
